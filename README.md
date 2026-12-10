@@ -21,4 +21,4 @@
 - Portfolio: [franciscodiakoma.com](https://franciscodiakomadev.vercel.app/)
 - Telefone : +244 957 777 993
 - Whatsapp : +244 957 777 
-- Location : Luand / Angola 
+- Location : Luanda / Angola 
